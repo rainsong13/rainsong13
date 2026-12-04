@@ -36,6 +36,6 @@
 ## 🐍 Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rainsong13/rainsong13/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rainsong13/rainsong13/output/github-snake.svg" alt="Contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rainsong13/rainsong13/refs/heads/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/rainsong13/rainsong13/refs/heads/output/github-snake.svg" alt="Contribution snake" />
 </picture>
